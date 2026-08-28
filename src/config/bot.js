@@ -23,7 +23,7 @@ export const botConfig = {
     // 5 = Competing
     activities: [
       {
-        name: " ", // required by Discord API, not shown in the client
+        name: "Watching", // required by Discord API, not shown in the client
         state: "the server grow",     // this is what people actually see
         type: 4,               // Custom
       },
